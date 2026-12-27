@@ -1,0 +1,5 @@
+secrets.h
+build/
+.vscode/
+bitki-takip/kayitlar/
+__pycache__/
